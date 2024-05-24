@@ -9,9 +9,9 @@ Be warned though, this language is hard, and requires ***strict syntax***, so al
 
 It starts with this:
 
-`ELEMENT <id>  
-NAME <name>  
-COLOR <rgb color values separated by comma>  `
+`ELEMENT <id>`  
+`NAME <name>`  
+`COLOR <rgb color values separated by comma>`  
 
 ### Behavior Syntax
 
