@@ -17,18 +17,21 @@ It starts with this:
 
 This is the real hard part. The behavior syntax. A behavior line goes like this, ***strictly***:
 
-`BEHAVIOR IF (<coords>) <id-check> THEN <action>(<coords>) CHANCE <percent-chance-action>% SKIP [<skips>]`
+`BEHAVIOR IF (<coords>) <id-check> THEN <action>(<coords>) CHANCE <percent-chance-action>% AS <element> SKIP [<skips>]`
 
 The `<coords>` means strictly, `<x to add>,<y to add>`.  
 The `<id-check>` means the id of the element you are trying to check if it is something.  
 The `<action>` means the action you are going to do. List of actions below.  
 The `<percent-chance-action>` means the chance in percent that the action is going to happen.  
+The `<element>` means the element you want to pretend to be.  
 The `<skips>` means the relative commands to that to skip.  
 
 #### List of Actions
 
-Currently there is only one action. `SWAP`.  
-It swaps places with another place on the grid.
+Currently there are only two actions.  
+`SWAP`, and `COPY`.  
+`SWAP` swaps places with another place on the grid.  
+`COPY` copies yourself to another place on the grid.  
 
 #### Another Syntax?!
 
