@@ -37,16 +37,18 @@ Currently there are only two actions.
 `SWAP` swaps places with another place on the grid.  
 `COPY` copies yourself to another place on the grid.  
 
-#### Another Syntax?!
+### Data Syntax
 
 There is another form of behavior, data management!  
-A data management line goes like this, ***strictly***:
+A data management line goes like this:
 
 `BEHAVIOR DATA <key> <key-values>`
 
 The `<key>` means the thing you will change. Currently, it can be either `ORDERED` or `EXTRA`.  
 If it is `ORDERED`, then you can write for `<key-values>` a 0 or a 1. If it is a 0, then that will make the entire part of the script that hasn't been run yet _unordered_. If it is a 1, then it will make the entire script _ordered_.  
-If the key is `EXTRA`, then it will set an extra data key. the `<key-values>` is `KEY: <data-key> VAL: <data-value>`.  
+If the key is `EXTRA`, then it will set an extra data key. the `<key-values>` can be one of these things: `KEY: <data-key> VAL: <data-value>`, `KEY: <data-key> MOVETO <k2>`, `KEY: <data-key> OPERATION <op> K2 <k2>`.  
 The `<data-key>` means, the key that the value will be set to.  
 The `<data-value>` means the value that will be put at the key.  
-Currently, you can't do anything with extra data. So for now, you can just ignore it.
+`<k2>` means the second data extra key.
+`<op>` means the operation to apply. This can be one of these: `=`,`+`,`-`,`x`,`/`,`%`,`^`.
+If it is unclear, / means division, % means mod, and ^ means exponentiation.
