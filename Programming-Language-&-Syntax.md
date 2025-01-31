@@ -17,10 +17,14 @@ It starts with this:
 
 This is the real hard part. The behavior syntax. A behavior line goes like this, ***strictly***:
 
-`BEHAVIOR IF (<coords>) <id-check> THEN <action>(<coords>) CHANCE <percent-chance-action>% AS <element> SKIP [<skips>]`
-
+`BEHAVIOR <if condition> THEN <action>(<coords>) CHANCE <percent-chance-action>% AS <element> SKIP [<skips>]`
+`<if condition>` can be `IF (<coords>) <id-check>`, `IFDATA EXTRA KEY:<k1> <operation> <k2>`, or simply `DO`.
 The `<coords>` means strictly, `<x to add>,<y to add>`.  
 The `<id-check>` means the id of the element you are trying to check if it is something.  
+The `<k1>` means the first key of the extra data.
+The `<k2>` means the second key of the extra data.
+The `<operation>` is the boolean operation to apply. This can be `=`, `>`, `<`, `>=`, or `<=`.
+
 The `<action>` means the action you are going to do. List of actions below.  
 The `<percent-chance-action>` means the chance in percent that the action is going to happen.  
 The `<element>` means the element you want to pretend to be.  
